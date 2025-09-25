@@ -1,0 +1,5 @@
+# 运行 lint 检查
+pnpm lint
+
+# 运行格式化检查
+pnpm format:check
